@@ -1,0 +1,32 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Thu Nov 26 06:46:35 2026
+[*]
+[dumpfile] "C:\Users\Ameena sayyed\Desktop\verilog projects\mini_project\clock_gating.vcd"
+[dumpfile_mtime] "Thu Nov 26 06:32:20 2026"
+[dumpfile_size] 9496
+[savefile] "C:\Users\Ameena sayyed\Desktop\verilog projects\mini_project\miniproject_clkgating.gtkw"
+[timestart] 0
+[size] 1366 697
+[pos] -165 -90
+*-13.750900 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_dynamic_clock_gating.
+[treeopen] tb_dynamic_clock_gating.DUT.
+[sst_width] 197
+[signals_width] 174
+[sst_expanded] 1
+[sst_vpaned_height] 187
+@28
+tb_dynamic_clock_gating.DUT.clk
+@22
+tb_dynamic_clock_gating.DUT.activity[3:0]
+@28
+tb_dynamic_clock_gating.DUT.reset_n
+@22
+tb_dynamic_clock_gating.DUT.clock_enable[3:0]
+tb_dynamic_clock_gating.DUT.gated_clk[3:0]
+tb_dynamic_clock_gating.DUT.gated_count[31:0]
+@23
+tb_dynamic_clock_gating.DUT.normal_count[31:0]
+[pattern_trace] 1
+[pattern_trace] 0
